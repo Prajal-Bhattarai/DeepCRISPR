@@ -1,0 +1,11 @@
+# PyTorch: if you already have a CUDA build installed in your .venv, `pip install -r` will keep it.
+# Otherwise install the build matching your system first: https://pytorch.org/get-started/locally/
+torch>=2.2
+numpy>=1.26
+pandas>=2.1
+openpyxl>=3.1
+scikit-learn>=1.4
+scipy>=1.11
+matplotlib>=3.9
+PyYAML>=6.0
+pytest>=8.0

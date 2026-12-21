@@ -1,23 +1,30 @@
-# Python virtual environment
+# Environments
 .venv/
+venv/
+env/
 
-# Python cache
+# Python / tooling caches
 __pycache__/
-*.pyc
-
-# Jupyter
+*.py[cod]
+.pytest_cache/
 .ipynb_checkpoints/
+.mypy_cache/
+.ruff_cache/
 
-# Environment variables / secrets
-.env
-
-# VS Code settings
+# Editors / OS
 .vscode/
+.idea/
+.DS_Store
+Thumbs.db
 
-# Large model files
-*.pt
-*.pth
-*.ckpt
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
 
-# Generated results
-results/
+# Dataset: not redistributed by default, see data/README.md.
+# (Remove the next line if you have confirmed you may redistribute the file.)
+data/*.xlsx
+data/processed/
+
+# Note: trained checkpoints in models/*.pth are small (~0.1 MB) and are intentionally tracked.

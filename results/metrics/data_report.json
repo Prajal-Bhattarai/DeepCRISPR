@@ -1,0 +1,84 @@
+{
+  "n_rows": 16749,
+  "n_unique_sequences": 12465,
+  "rows_per_cell_line": {
+    "hela": 8101,
+    "hct116": 4239,
+    "hek293t": 2333,
+    "hl60": 2076
+  },
+  "sequence_lengths": {
+    "23": 16749
+  },
+  "nucleotide_alphabet": [
+    "A",
+    "C",
+    "G",
+    "T"
+  ],
+  "terminal_dinucleotides": {
+    "GG": 16749
+  },
+  "missing_values": {
+    "sgRNA": 0,
+    "Normalized efficacy": 0,
+    "Cell line": 0
+  },
+  "duplicate_sequence_within_cell_line": 0,
+  "cell_lines_per_sequence": {
+    "1": 8248,
+    "2": 4150,
+    "3": 67
+  },
+  "target_min": 0.0,
+  "target_max": 1.0,
+  "target_by_cell_line": {
+    "hct116": {
+      "count": 4239,
+      "mean": 0.25427649878308134,
+      "std": 0.17174289542140414,
+      "min": 0.000276044734902952,
+      "median": 0.209607288204078,
+      "max": 0.945897779322573
+    },
+    "hek293t": {
+      "count": 2333,
+      "mean": 0.23760561118821608,
+      "std": 0.11982346770428393,
+      "min": 0.0369095426573077,
+      "median": 0.208087396716443,
+      "max": 0.590266640651038
+    },
+    "hela": {
+      "count": 8101,
+      "mean": 0.25692025169038696,
+      "std": 0.18209686413149517,
+      "min": 0.0,
+      "median": 0.206530825495925,
+      "max": 1.0
+    },
+    "hl60": {
+      "count": 2076,
+      "mean": 0.2321693734414821,
+      "std": 0.11350840831618808,
+      "min": 0.0277828845416346,
+      "median": 0.219842132190537,
+      "max": 0.692699498961697
+    }
+  },
+  "split_sequence_overlaps": {
+    "train_val": 0,
+    "train_test": 0,
+    "val_test": 0
+  },
+  "split_rows": {
+    "train": 11769,
+    "val": 2481,
+    "test": 2499
+  },
+  "split_unique_sequences": {
+    "train": 8725,
+    "val": 1869,
+    "test": 1871
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "kmer_sizes": [
+    1,
+    2,
+    3
+  ],
+  "n_features": 88,
+  "selected_alpha": 100,
+  "alphas_tried": [
+    0.1,
+    1,
+    10,
+    100,
+    1000,
+    10000
+  ]
+}
