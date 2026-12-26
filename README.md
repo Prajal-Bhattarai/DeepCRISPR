@@ -1,4 +1,4 @@
-# DeepCrispr
+# DeepCRISPR
 
 Deep learning for predicting CRISPR-Cas9 sgRNA on-target efficacy from sequence.
 
@@ -153,8 +153,8 @@ computed on test sequences.
 ## Installation
 
 ```bash
-git clone https://github.com/Prajal-Bhattarai/DeepCrispr.git
-cd DeepCrispr
+git clone https://github.com/Prajal-Bhattarai/DeepCRISPR.git
+cd DeepCRISPR
 python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 python -c "import torch; print(torch.__version__, torch.cuda.is_available())"
@@ -185,7 +185,7 @@ versions and hardware can change results slightly, so expect numbers close to th
 ## Project structure
 
 ```
-DeepCrispr/
+DeepCRISPR/
 ├── configs/        YAML configs
 ├── data/           raw/ and processed/ (not committed), data/README.md
 ├── notebooks/      exploration, preprocessing, model development, evaluation
