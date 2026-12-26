@@ -1,0 +1,10 @@
+base: base.yaml
+run_name: cnn_bilstm
+model:
+  name: cnn_bilstm
+  params:
+    channels: 64
+    kernel_size: 5
+    lstm_hidden: 64
+    hidden: 64
+    dropout: 0.3

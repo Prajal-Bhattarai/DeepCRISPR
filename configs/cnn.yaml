@@ -1,0 +1,9 @@
+base: base.yaml
+run_name: cnn
+model:
+  name: cnn
+  params:
+    channels: 64
+    kernel_sizes: [3, 5, 7]
+    hidden: 128
+    dropout: 0.3

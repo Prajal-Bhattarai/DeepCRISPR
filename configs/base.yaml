@@ -1,0 +1,28 @@
+seed: 42
+
+data:
+  raw_path: data/raw/additional_file_5.xlsx   # place the supplementary Excel file here
+  processed_dir: data/processed
+  seq_col: sgRNA
+  label_col: Normalized efficacy
+  seq_len: 23                 # 20-nt protospacer + 3-nt PAM
+  use_cell_line: false        # append one-hot cell line as extra input
+  split:
+    train: 0.70
+    val: 0.15
+    test: 0.15
+  target_transform: none      # none | standardize (fit on train only)
+
+training:
+  epochs: 100
+  batch_size: 64
+  lr: 0.001
+  weight_decay: 0.0001
+  patience: 15                # early stopping on val loss
+  lr_patience: 5              # ReduceLROnPlateau
+  lr_factor: 0.5
+  grad_clip: 1.0
+  num_workers: 0
+  checkpoint_dir: checkpoints
+  metrics_dir: results/metrics
+  figures_dir: results/figures

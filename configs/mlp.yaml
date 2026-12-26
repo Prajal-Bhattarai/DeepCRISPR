@@ -1,0 +1,7 @@
+base: base.yaml
+run_name: mlp
+model:
+  name: mlp
+  params:
+    hidden: [256, 128, 64]
+    dropout: 0.3
